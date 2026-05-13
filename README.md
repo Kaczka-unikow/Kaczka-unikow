@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&text=Kaczka%20Unikow&section=header&reversal=false)
+![header](https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&text=Kaczka%20Unikow&section=header&reversal=false)
 
 ## Languages I use
 <div>
